@@ -1,0 +1,300 @@
+.attempt-history-page,
+.attempt-history-page * {
+  box-sizing: border-box;
+}
+
+.attempt-history-page {
+  min-height: calc(100vh - 70px);
+  background: #f5f7fb;
+  padding: 36px 24px;
+}
+
+.history-header {
+  max-width: 1100px;
+  margin: 0 auto 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.history-header h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.history-header p {
+  margin: 8px 0 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.back-btn {
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  color: #111827;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.back-btn:hover {
+  background: #f9fafb;
+}
+
+.attempt-list {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.attempt-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+}
+
+.attempt-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid #eef2f6;
+  padding-bottom: 18px;
+}
+
+.attempt-top h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+  word-break: break-word;
+}
+
+.subject-name {
+  margin: 6px 0 0;
+  color: #6b7280;
+  font-size: 14px;
+  word-break: break-word;
+}
+
+.score-box {
+  min-width: 96px;
+  padding: 10px 14px;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.score-box strong {
+  font-size: 25px;
+  font-weight: 700;
+  color: #2563eb;
+  line-height: 1.2;
+}
+
+.score-box span {
+  margin-top: 2px;
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.attempt-stats {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.stat {
+  background: #f8fafc;
+  border: 1px solid #f1f5f9;
+  padding: 14px 12px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.stat span {
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.stat strong {
+  font-size: 17px;
+  font-weight: 700;
+  color: #111827;
+  white-space: nowrap;
+}
+
+.correct strong {
+  color: #16803c;
+}
+
+.wrong strong {
+  color: #d93025;
+}
+
+.skipped strong {
+  color: #d97706;
+}
+
+.attempt-bottom {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #eef2f6;
+  color: #6b7280;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.history-message {
+  max-width: 1100px;
+  margin: 50px auto;
+  text-align: center;
+  font-size: 16px;
+  color: #4b5563;
+}
+
+.history-error {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 18px 20px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #dc2626;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.empty-history {
+  max-width: 480px;
+  margin: 60px auto;
+  text-align: center;
+  background: #ffffff;
+  padding: 40px 28px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+}
+
+.empty-icon {
+  font-size: 46px;
+  line-height: 1;
+}
+
+.empty-history h2 {
+  margin: 16px 0 8px;
+  font-size: 22px;
+  color: #111827;
+}
+
+.empty-history p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.empty-history button {
+  margin-top: 22px;
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.empty-history button:hover {
+  background: #1d4ed8;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .attempt-stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .attempt-history-page {
+    padding: 20px 14px;
+  }
+
+  .history-header {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+  }
+
+  .history-header h1 {
+    font-size: 25px;
+  }
+
+  .attempt-card {
+    padding: 18px 16px;
+  }
+
+  .attempt-top {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 14px;
+  }
+
+  .score-box {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+  }
+
+  .score-box strong {
+    font-size: 22px;
+  }
+
+  .attempt-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 16px;
+  }
+
+  .stat {
+    padding: 12px;
+  }
+
+  .stat strong {
+    font-size: 16px;
+  }
+
+  .empty-history {
+    margin: 32px auto;
+    padding: 32px 20px;
+  }
+}
